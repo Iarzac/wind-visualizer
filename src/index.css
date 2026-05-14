@@ -1,0 +1,55 @@
+/* =============================
+   WIND VISUALIZER — GLOBAL CSS
+   Scientific Dark Dashboard
+   ============================= */
+
+:root {
+  --bg-deep:      #060b18;
+  --bg-panel:     #0d1526;
+  --bg-card:      #111d35;
+  --bg-hover:     #162040;
+  --accent-cyan:  #00e5ff;
+  --accent-teal:  #00b4d8;
+  --accent-gold:  #ffd166;
+  --accent-green: #06d6a0;
+  --text-primary: #e8f4fd;
+  --text-muted:   #7a94b8;
+  --text-dim:     #3d5a80;
+  --border:       rgba(0, 229, 255, 0.12);
+  --border-active:rgba(0, 229, 255, 0.45);
+  --glow-cyan:    0 0 20px rgba(0, 229, 255, 0.25);
+  --glow-strong:  0 0 40px rgba(0, 229, 255, 0.4);
+  --font-display: 'Syne', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-display);
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  /* Subtle grid texture */
+  background-image:
+    linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--accent-teal); border-radius: 3px; }
+
+button { font-family: var(--font-display); cursor: pointer; border: none; }
